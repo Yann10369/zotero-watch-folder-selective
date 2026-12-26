@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<?xml-stylesheet href="chrome://global/skin/" type="text/css"?>
+<window id="wfmr-manager" xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+  xmlns:html="http://www.w3.org/1999/xhtml" width="700" height="600" title="监控白名单">
+  <html:style>
+    :root { color-scheme:light dark; background:Canvas; color:CanvasText;
+      min-width:480px; min-height:335px; font:message-box; font-size:14px; }
+    [hidden] { display:none !important; }
+    * { box-sizing:border-box; }
+    /* picker */
+    main { display:flex; flex-direction:column; gap:14px; padding:19px 21px 16px; height:100vh; overflow:auto; }
+    header, #wfmr-source, #wfmr-manage { display:flex; gap:8px; align-items:center; }
+    #wfmr-manage { flex-wrap:wrap; justify-content:flex-end; }
+    #wfmr-info { flex:1; min-width:110px; }
+    h1 { font-size:18px; font-weight:600; margin:0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+    h1::before { content:""; display:inline-block; vertical-align:-3px; margin-inline-end:8px; width:19px; height:19px;
+      background:light-dark(#b44951,#d67b81); mask:url("chrome://zotero/skin/collection-tree/16/white/collection.svg") center / contain no-repeat; }
+    #wfmr-manager #wfmr-open { display:block; padding:0; border:0; min-height:0; background:transparent; font-size:13px;
+      opacity:.75; user-select:text; text-overflow:ellipsis; max-width:100%; overflow:hidden; cursor:pointer; margin-top:4px; }
+    #wfmr-manager #wfmr-open:hover { text-decoration:underline; }
+    #wfmr-message, #wfmr-state { margin:0; font-size:13px; opacity:.82; overflow-wrap:anywhere; }
+    #wfmr-path-input { min-width:120px; flex:1; }
+    #wfmr-manager #wfmr-folders { margin:0; flex:1; min-height:220px; }
+    #wfmr-manager #wfmr-folder-path { display:none; }
+    #wfmr-manager #wfmr-folder-list { flex:1; min-height:90px; max-height:none; }
+    #wfmr-manager #wfmr-detach { border-color:transparent; background:none; opacity:.75; padding-inline:6px; }
+    #wfmr-manager #wfmr-detach:hover { color:light-dark(#a4292f,#ff9ca2); opacity:1; }
+    #wfmr-message:empty { display:none; }
+    .wfmr-error,#wfmr-message[data-error="true"] { color:light-dark(#a4292f,#ff9ca2); opacity:1; }
+    main:has(#wfmr-source:not([hidden])):has(#wfmr-folders[hidden]) { justify-content:center; padding:6%; }
+    main:has(#wfmr-source:not([hidden])):has(#wfmr-folders[hidden]) h1 { font-size:20px; }
+    @media (max-width:570px) { header { flex-wrap:wrap; } #wfmr-info { min-width:100%; } }
+  </html:style>
+  <html:main>
+    <html:header>
+      <html:div id="wfmr-info">
+        <html:h1 id="wfmr-title">监控文件夹</html:h1>
+        <html:button type="button" id="wfmr-open" hidden="hidden"/>
+      </html:div>
+      <html:div id="wfmr-manage" hidden="hidden">
+        <html:span id="wfmr-state" hidden="hidden"/>
+        <html:button type="button" id="wfmr-toggle">暂停</html:button>
+        <html:button type="button" id="wfmr-scan">立即扫描</html:button>
+        <html:button type="button" id="wfmr-detach">解除绑定…</html:button>
+      </html:div>
+    </html:header>
+    <html:div id="wfmr-source">
+      <html:input id="wfmr-path-input" placeholder="粘贴文件夹路径" aria-label="本地文件夹路径"/>
+      <html:button type="button" id="wfmr-preview">预览</html:button>
+      <html:button type="button" id="wfmr-browse">选择目录…</html:button>
+    </html:div>
+    <html:div id="wfmr-message" role="status" aria-live="polite"/>
+    <!-- picker -->
+  </html:main>
+  <script src="chrome://zotero-watch-folder-multiroot/content/manage.js"/>
+</window>

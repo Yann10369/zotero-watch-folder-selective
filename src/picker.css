@@ -1,0 +1,45 @@
+    #wfmr-folders { display:flex; flex-direction:column; gap:10px; min-width:0; margin:8px 0 14px; }
+    #wfmr-folders[hidden], #wfmr-folders [hidden], #wfmr-options [hidden], #wfmr-folder-warning:empty { display:none !important; }
+    #wfmr-folder-path { font:inherit; overflow-wrap:anywhere; opacity:.75; user-select:text; }
+    .wfmr-tools, .wfmr-footer { display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+    #wfmr-folder-search { min-width:128px; flex:1; }
+    #wfmr-folder-search, #wfmr-path-input {
+      border:1px solid color-mix(in srgb,currentColor 18%, transparent); border-radius:6px;
+      color:inherit; background:color-mix(in srgb,currentColor 3%,transparent); padding:6px 10px; font:inherit; margin:0;
+    }
+    #wfmr-folders button, #wfmr-manager button, .wfmr-card button {
+      margin:0; padding:5px 10px; min-width:0; min-height:28px; border-radius:5px; font:inherit;
+      border:1px solid color-mix(in srgb,currentColor 17%,transparent); color:inherit;
+      background:color-mix(in srgb,currentColor 3%,transparent); white-space:nowrap;
+    }
+    #wfmr-folders button:disabled, #wfmr-manager button:disabled { opacity:.55; }
+    #wfmr-folder-list { overflow:auto; max-height:40vh; min-height:62px; border:1px solid color-mix(in srgb,currentColor 16%, transparent);
+      border-radius:8px; padding:4px; scrollbar-width:thin; }
+    #wfmr-folder-count { margin-inline-end:auto; font-variant-numeric:tabular-nums; font-size:.94em; opacity:.76; }
+    .wfmr-folder-row { display:flex; align-items:center; border-radius:4px; min-height:30px; }
+    .wfmr-folder-row label { display:flex; flex:1; min-width:0; cursor:pointer; align-items:center; gap:9px; padding:6px 10px 6px 3px; margin:0; }
+    .wfmr-folder-row input { margin:0; flex:none; }
+    .wfmr-folder-row .wfmr-name { flex:1; min-width:0; overflow-wrap:anywhere; }
+    .wfmr-folder-row small { white-space:nowrap; margin:0; font-size:.9em; }
+    .wfmr-folder-row:focus-within { background:color-mix(in srgb, AccentColor 9%, transparent); }
+    .wfmr-children { opacity:.64; font-variant-numeric:tabular-nums; }
+    .wfmr-fresh { color:light-dark(#116449,#82ccae); }
+    #wfmr-folders .wfmr-twisty, .wfmr-spacer { flex:none; width:24px; height:24px; min-height:0; padding:0; border:none; background:none; }
+    #wfmr-folders .wfmr-twisty { cursor:pointer; display:grid; place-items:center; }
+    .wfmr-twisty::before { content:""; width:6px; height:6px; border:solid currentColor; border-width:0 1.5px 1.5px 0;
+      opacity:.7; transform:rotate(-45deg); }
+    .wfmr-twisty[aria-expanded="true"]::before { transform:translateY(-1px) rotate(45deg); }
+    .wfmr-list-title, .wfmr-list-note { display:block; padding:6px 10px; opacity:.72; font-size:.93em; }
+    .wfmr-list-note { padding-block:22px; text-align:center; }
+    .wfmr-list-title:not(:first-child) { margin-top:5px; padding-top:10px; border-top:1px solid color-mix(in srgb,currentColor 12%,transparent); }
+    #wfmr-folders #wfmr-folder-save, #wfmr-manager #wfmr-browse { background:AccentColor; color:AccentColorText;
+      border-color:transparent; padding-inline:18px; font-weight:500; }
+    @media (hover:hover) and (pointer:fine) {
+      .wfmr-folder-row:hover, #wfmr-manager button:hover:enabled, #wfmr-folders button:hover:enabled, .wfmr-card button:hover:enabled {
+        background-color:color-mix(in srgb, currentColor 7%,transparent);
+      }
+      #wfmr-folders #wfmr-folder-save:hover:enabled, #wfmr-manager #wfmr-browse:hover:enabled { background:color-mix(in srgb,AccentColor 92%,black); }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      #wfmr-manager button:active:enabled, #wfmr-folders button:active:enabled { transform:scale(.97); }
+    }

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32"
+     fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>书页 · 文件夹监控</title>
+  <style>
+    .frame { stroke: #000000 }
+    .mark { stroke: #e3424e }
+  </style>
+  <path class="frame" d="M3 13V9a4 4 0 0 1 4-4h5l4 4h9a4 4 0 0 1 4 4v1M3 20v3a4 4 0 0 0 4 4h4m10 0h4a4 4 0 0 0 4-4v-3"/>
+  <path class="mark" d="m9.75 17.25 4.5 4.5 8-8"/>
+</svg>

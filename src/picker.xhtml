@@ -1,0 +1,17 @@
+  <html:section id="wfmr-folders" hidden="hidden" aria-label="监控白名单">
+    <html:div class="wfmr-path" id="wfmr-folder-path"/>
+    <html:div class="wfmr-tools">
+      <html:input id="wfmr-folder-search" type="search" placeholder="搜索目录或 PDF" aria-label="搜索所有层级"/>
+      <html:button type="button" id="wfmr-folder-expand">展开全部</html:button>
+      <html:button type="button" id="wfmr-folder-all">全选目录</html:button>
+      <html:button type="button" id="wfmr-folder-none">清空</html:button>
+      <html:button type="button" id="wfmr-folder-refresh">刷新</html:button>
+    </html:div>
+    <html:div id="wfmr-folder-list" role="group" aria-label="白名单"/>
+    <html:div class="wfmr-error" id="wfmr-folder-warning"/>
+    <html:div class="wfmr-footer">
+      <html:span id="wfmr-folder-count" aria-live="polite"/>
+      <html:button type="button" id="wfmr-folder-cancel">取消</html:button>
+      <html:button type="button" id="wfmr-folder-save">保存</html:button>
+    </html:div>
+  </html:section>
