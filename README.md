@@ -1,5 +1,6 @@
 # 书页 · 文件夹监控
 
+[![Zotero 中文社区 · 已收录](https://zotero-chinese.com/badges/listed.svg)](https://zotero-chinese.com/plugins/Yann10369/zotero-watch-folder-selective)
 [![syt2 插件市场 · 已收录](https://img.shields.io/badge/syt2%20%E6%8F%92%E4%BB%B6%E5%B8%82%E5%9C%BA-%E5%B7%B2%E6%94%B6%E5%BD%95-24805a?style=flat-square)](https://github.com/syt2/zotero-addons)
 
 [下载 XPI](https://github.com/Yann10369/zotero-watch-folder-selective/releases/latest/download/zotero-watch-folder-selective.xpi) · Zotero 10.x · 免费开源 · [GPL-3.0-only](LICENSE)
